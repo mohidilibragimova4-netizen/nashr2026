@@ -1,0 +1,256 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    color: #222222;
+}
+img{
+    max-width: 100%;
+}
+
+header {
+    display: flex;
+    justify-content:space-between;
+    align-items:cemter;
+
+
+    padding: 15px;
+    background-color: #ffffff;
+    
+    border-bottom : 3px solid #f5a623;
+
+}
+header nav {
+    display: flex;
+     align-items: center;
+    gap: 30px;
+}
+
+header nav ul{
+    display: flex;
+    gap: 25x;
+
+}
+
+header nav ul li a{
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+    
+}
+header nav ul li a:hover{
+    color: orange;
+    transition: 0.3s;
+}
+
+.register {
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.register :hover{
+    box-shadow: 0px 0px orange;
+
+
+} 
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #222;
+    width: 100%;
+    height: 550px;
+    padding-left: 60px;
+    padding-right: 60px;
+    gap: 40px;
+}
+
+.hero-text{
+    color: white;
+    max-width: 420px;
+    margin: 170px;
+}
+.hero-text-h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+
+}
+.hero-text p{
+    font-size: 15px;
+    color: #ccc;
+    margin-bottom: 30px;
+    line-height: 1.2;
+
+}
+
+.hero-text a{
+    background-color: orange;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+
+}
+.hero-text a:hover{
+    box-shadow: 0px 0px 5px white;
+    transition: 0.5s;
+}
+.hero-image{
+    position: relative;
+    top: 120px;
+    
+}
+.hero-image img{
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+}
+.hero-text div{
+    width: 50px;
+    height: 5px;
+    background-color: orange;
+    margin-bottom: 10px;
+
+}
+
+.features {
+    margin: 100px;
+    padding: 60px;
+    text-align: center;
+    background-color: white;
+}
+
+.features h2 {
+    text-align: start;
+    font-size: 40px;
+    margin-bottom: 30px;
+    color: #222;
+   
+}
+
+.features ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+
+}
+
+.features ul li {
+    background-color: #fff8f0;
+    border:1px solid orange;
+    border-radius: 10px;
+    padding: 30px;
+    width: 280px;
+    
+}
+.feature ul li img{
+    margin: 0px auto 15px;
+    width: 60px;
+     
+}
+.feature ul li p{
+    font-size: 14px;
+    color: gray;
+
+}
+
+.sale {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1100px;
+    height: 500px;
+    background-color: #2b2b2b;
+    padding: 60px;
+    margin: auto;
+    border-radius: 10px;
+    gap: 40px;
+
+}
+
+.sale-text{
+    color: white;
+    width: 460px;
+}
+
+.sale-text h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+.sale-text p{
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    
+}
+.sale-text a{
+    background-color: orange;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+    
+}
+.sale-text a:hover {
+    box-shadow: 0px 0px 10px white;
+    transition: 0.5;
+}
+
+.sale image  {
+    position: relative;
+    top: -80px;
+
+}
+
+.sale image img{
+    border-radius: 10px;
+    width: 440px;
+    height: 440pxf;
+}
+
+.footer {
+    margin-top: 40px;
+    background-color: #d1d1d1;
+    color: #222;    
+    padding: 40px 200px 30px;
+
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+.footer-top ul {
+    display: flex;
+    gap: 10px;
+
+}
+
+.footer-top ul li a img {
+    width: 24px;
+}
+
+.footer-links{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.footer-links ul li a{
+    font-size: 15px;
+    color: #555;
+}
+
+.footer-links ul li:first-child a {
+    color: black;
+    font-weight: bold;
+}
